@@ -1,6 +1,6 @@
 ## Hi, I'm Anand 👋
  
-**Senior Java Tech Lead & Consultant**, based in Peterborough, UK.
+**Senior Java Tech Lead & Consultant**, based in United Kingdom.
  
 For 14+ years I've built and modernised business-critical systems across **payments, banking, automotive AI and music licensing**. I'm an **AI-augmented engineer**: I use **Claude Code** and GitHub Copilot to deliver faster, while I own the architecture, review every change and keep the guardrails production systems need: tests, security and compliance.
  
